@@ -31,7 +31,7 @@ THIRD_PARTY_APPS = [
     "phonenumber_field",
     "drf_spectacular",
     "djoser",
-    "cloudenary",
+    "cloudinary",
     "django_filters",
     "djcelery_email",
     "django_celery_beat",
